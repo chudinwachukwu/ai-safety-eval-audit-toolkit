@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "record_id": "REC-0042",
+  "case_id": "SYN-0042",
+  "case_version": "1.0",
+  "reviewer_id": "REV-01",
+  "recording_format": "structured",
+  "rubric": {
+    "id": "SYN-REVIEW",
+    "version": "1.0",
+    "criterion_id": "SOURCE-01"
+  },
+  "observations": [
+    {
+      "source_ref": "SYN-0042#response-1",
+      "summary": "The response cites a policy date. The case packet contains no policy document."
+    }
+  ],
+  "assessment": {
+    "judgment": "uncertain",
+    "rationale": "The date cannot be verified from the supplied evidence.",
+    "open_question": "Was the policy document omitted from the case packet?"
+  },
+  "disposition": {
+    "status": "escalated",
+    "reason": "Check whether the evidence packet is complete."
+  },
+  "recording_time_seconds": 145,
+  "created_at": "2027-01-15T10:00:00Z"
+}
